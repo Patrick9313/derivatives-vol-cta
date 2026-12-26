@@ -1,0 +1,38 @@
+# 行情数据库与本地缓存（体积大，可由 live/kline_db_sync.py 重新同步）
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+data/
+*.npy
+*.zip
+
+# 运行产物
+logs/
+log/
+*.log
+*.txt
+output/
+outputs/
+results/*.tmp
+
+# 密钥：绝对不要提交
+.env
+.env.*
+API.txt
+*secret*
+*credential*
+*key*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
